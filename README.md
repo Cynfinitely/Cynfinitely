@@ -31,19 +31,19 @@ Search for a Crustacean’s Claw, equip it in the upper-limb socket, and see the
 
 `TypeScript` `Next.js` `SQLite` · [Try the planner](https://exilewise.com/poe1/viscera#wickerman) · [Source](https://github.com/Cynfinitely/exilewise)
 
-### Rüyamda
+### Control
 
-[![Rüyamda’s Turkish landing page introducing the human interpreter and explaining the service](media/ruyamda.jpg)](https://ruyamda.vercel.app)
+[![Control’s daily planner showing sample tasks, priorities, and categories](media/control.jpg)](https://control-two-psi.vercel.app)
 
-A Turkish-language platform for written dream interpretations. A human interpreter writes each reply. The software handles the work around it, from tracking a submission and confirming payment to notifying the customer.
+I built Control to plan my day around two questions. What needs my attention at work, and what do I want to make time for afterward? I can drag tasks into order, filter by category, and use reports to see how my routines change from week to week.
 
-`Next.js` `Prisma` `PostgreSQL` · [Visit Rüyamda](https://ruyamda.vercel.app)
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` · [Open Control (invite-only)](https://control-two-psi.vercel.app) · [Source](https://github.com/Cynfinitely/Control)
 
 ## Also on my workbench
 
 | Project | What I built |
 | --- | --- |
-| [Control](https://github.com/Cynfinitely/Control) · [App](https://control-two-psi.vercel.app) | My daily planner. I can put a task in a time slot, drag it into order, or step back and compare trends across habits, health, and spending. |
+| [Rüyamda](https://ruyamda.vercel.app) · private repo | A Turkish-language platform where customers submit dreams and receive written replies from a human interpreter. |
 | Engoryx · private | An engineering workspace where teams connect GitHub activity to project goals, record daily updates, and track milestones. Teams can also plan projects without a GitHub account. |
 | [EchoScribe](https://github.com/Cynfinitely/EchoScribe) · [Demo](https://huggingface.co/spaces/Cynfinitely/EchoScribe) | A Whisper transcription app that turns a recording into timestamped text, subtitles, or JSON. |
 | [AquiReminder](https://github.com/Cynfinitely/AquiReminder) | A six-language Chrome extension that reminds you to drink water, even after you close the popup. |
