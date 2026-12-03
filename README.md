@@ -17,7 +17,7 @@ I build fullstack web applications with Next.js and Azure, ship products that re
 
 ## About
 
-Senior fullstack developer based in Helsinki, with experience across the stack — from React and Next.js frontends to Node, Java, and Python backends. I care about clean architecture, readable code, and getting software into the hands of real users. At **Northfina**, I build Next.js and Azure Functions apps for the **Etufillari** bike-benefits platform. Outside of work, I maintain **Control** (life-management), **Engoryx** (engineering management), **CynSeat** (ticketing for NGOs), **DüşYora** (dream interpretation), tools like Craft Master 67, transcription pipelines, and browser extensions, and I'm building a 2D game, **Gloamflux**, in Godot. Every repo follows my own engineering standard — agent rules, git hooks, Conventional Commits, lint/format/audit gates, secret scanning, and CI. I also share job-hunting and engineering content on YouTube and mentor developers.
+Senior fullstack developer based in Helsinki, with experience across the stack — from React and Next.js frontends to Node, Java, and Python backends. I care about clean architecture, readable code, and getting software into the hands of real users. At **Northfina**, I build Next.js and Azure Functions apps for the **Etufillari** bike-benefits platform. Outside of work, I maintain **Control** (life-management), **Engoryx** (engineering management), **CynSeat** (ticketing for NGOs), **Rüyamda** (dream interpretation), tools like Exilewise, transcription pipelines, and browser extensions, and I'm building a 2D game, **Gloamflux**, in Godot. Every repo follows my own engineering standard — agent rules, git hooks, Conventional Commits, lint/format/audit gates, secret scanning, and CI. I also share job-hunting and engineering content on YouTube and mentor developers.
 
 ---
 
@@ -29,7 +29,7 @@ Senior fullstack developer based in Helsinki, with experience across the stack �
 
 **[Control](https://github.com/Cynfinitely/Control) · [Live demo](https://control-two-psi.vercel.app)**
 
-Invite-only personal life-management app — todos, goals, budget with bank CSV import, health and migraine diary, journal, food logging and meal planning, exercise and workout programs, religious practice, career, networking, weather, and cross-area reports. Each user switches modules on and off, joins through single-use expiring invite links, and gets a page guide on every page. Cloud PostgreSQL so it works on Mac, desktop, and iPhone.
+An invite-only app I use to plan my day and track goals, spending, exercise, and health. Tasks have time slots, category filters, and drag-and-drop ordering. Reports compare periods and chart trends across the modules each person chooses to use.
 
 `Next.js 16` `React 19` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` `Tailwind CSS`
 
@@ -41,9 +41,9 @@ Multi-tenant engineering-management platform — teams, daily updates, project r
 
 #### Game
 
-**[Craft Master 67](https://github.com/Cynfinitely/Craft-master-67) · [Live demo](https://craft-master-67.vercel.app)**
+**[Exilewise](https://github.com/Cynfinitely/exilewise) · [Live demo](https://exilewise.com)**
 
-Local-first Path of Exile 2 crafting helper. Its crafting brain simulates every technique it knows — essences, desecration with Well of Souls, fracturing, alloys, Greater Exaltation, side omens — tunes each one's options, and ranks them by expected cost per finished item, with the 50% / 90% cost spread, success rate, and a shopping list. Also recommends a base for a goal, mass-crafts batches, plans from a pasted item or PoB code, and re-prices saved plans at live poe2scout prices.
+Tools for Path of Exile players. For PoE 2, the crafting planner simulates ways to reach a target item and compares their estimated cost and odds. For PoE 1, players can look up Covens viscera and follow a Temple of Atzoatl farming guide.
 
 `Next.js 16` `React 19` `TypeScript` `Tailwind CSS 4` `SQLite` `Drizzle`
 
@@ -85,9 +85,9 @@ Marketing website for MTS Security in Augsburg — homepage plus security and fa
 
 `HTML` `CSS` `JavaScript` `Vercel`
 
-**DüşYora** · private repo · [Live demo](https://dusyora.vercel.app)
+**Rüyamda** · private repo · [Live demo](https://ruyamda.vercel.app)
 
-Turkish dream-interpretation platform — customers buy credits or a subscription, submit a dream, and receive a written interpretation from a real interpreter, not an AI. Payments, email, and analytics sit behind small provider ports.
+A Turkish-language service where customers submit a dream and receive a written interpretation from a human interpreter. The platform tracks submissions, payment confirmations, and delivery updates.
 
 `Next.js` `TypeScript` `Prisma` `PostgreSQL` `Auth.js` `Tailwind CSS`
 
@@ -97,7 +97,7 @@ Turkish dream-interpretation platform — customers buy credits or a subscriptio
 
 **[CynSeat](https://github.com/Cynfinitely/cynseat) · [Live demo](https://cynseat.vercel.app)**
 
-Free ticketing platform for NGOs and event organizers, rebuilt from a single-event storefront into a full platform — organizations with roles and invitations, a shared venue directory, multilingual events, general-admission and reserved seating (seat-map editor and seat picker), each organization's own Stripe Connect account, QR and PDF tickets, refunds, door check-in, attendee exports, and data retention. English, Finnish, and Turkish. The first version served **200+ users and NGOs**.
+Free ticketing for NGOs and event organizers. The original storefront served **200+ users and NGOs**. Organizers can now set up events, design seating plans, price sections and age groups, and preview tickets. Buyers receive QR tickets that door staff can scan at check-in. The platform supports English, Finnish, and Turkish.
 
 `Next.js 16` `TypeScript` `PostgreSQL` `Drizzle` `Better Auth` `Stripe` `Tailwind CSS`
 
