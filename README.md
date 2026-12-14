@@ -35,7 +35,7 @@ Search for a Crustacean’s Claw, equip it in the upper-limb socket, and see the
 
 [![Control’s daily planner showing sample tasks, priorities, and categories](media/control.jpg)](https://control-two-psi.vercel.app)
 
-I built Control to plan my day around two questions. What needs my attention at work, and what do I want to make time for afterward? I can drag tasks into order, filter by category, and use reports to see how my routines change from week to week.
+I built Control to plan my workday and keep track of what happens after it. Alongside my daily tasks, I can see who I’m due to catch up with, pick up from our last conversation, and set a follow-up. The exercise log shows how consistently I train and where I’ve set a new personal record.
 
 `Next.js` `TypeScript` `Prisma` `PostgreSQL` · [Open Control (invite-only)](https://control-two-psi.vercel.app) · [Source](https://github.com/Cynfinitely/Control)
 
@@ -43,12 +43,12 @@ I built Control to plan my day around two questions. What needs my attention at 
 
 | Project | What I built |
 | --- | --- |
-| [Rüyamda](https://ruyamda.vercel.app) · private repo | A Turkish-language platform for written dream interpretations, with a customer data export and delivery retries for missed notifications. |
-| Engoryx · private | An engineering workspace where teams can trace a pull request to the issues it closed and track points for completed project goals. |
-| [EchoScribe](https://github.com/Cynfinitely/EchoScribe) · [Demo](https://huggingface.co/spaces/Cynfinitely/EchoScribe) | A Whisper transcription app with queued processing. Upload audio or video in the browser and export timestamped text, subtitles, or JSON. |
-| [AquiReminder](https://github.com/Cynfinitely/AquiReminder) | A six-language water reminder for Chrome with a larger countdown and a timer that remembers your preferred interval between breaks. |
-| [MTS Security](https://github.com/Cynfinitely/mtssecurity) · [Site](https://www.mts-sicherheit.com) | A German and English site for an Augsburg security company, with bilingual quote forms, industry guides, and a careers enquiry page. |
-| Gloamflux · in development | A Godot platformer with three playable levels. Shed part of your shadow, restore your jump at a darkness well, and dodge tracking lamps in the Locklight Foundry. |
+| [Rüyamda](https://ruyamda.vercel.app) · private repo | A Turkish-language platform for human dream interpretations. Interpreters can save drafts, and operators can correct a payment reference while preserving the original purchase record. |
+| Engoryx · private | A team dashboard that puts blockers first and links leads to overdue work. Developers can see goal points across projects and export their history to CSV. |
+| [EchoScribe](https://github.com/Cynfinitely/EchoScribe) · [Demo](https://huggingface.co/spaces/Cynfinitely/EchoScribe) | A Whisper app that turns one recording into a transcript, subtitles, and JSON in a single run. Downloads on the hosted demo expire automatically. |
+| [AquiReminder](https://github.com/Cynfinitely/AquiReminder) | A six-language Chrome extension for water breaks, with adjustable reminder sounds, editable intervals, and keyboard-accessible controls. |
+| [MTS Security](https://github.com/Cynfinitely/mtssecurity) · [Site](https://www.mts-sicherheit.com) | A German and English site for an Augsburg security company. Customers can print service guides on A4 and correct a quote enquiry without retyping the details. |
+| Gloamflux · in development | A four-level Godot platformer with an original chiptune soundtrack. In the Gilded Downpour, gold marks warn where light will fall and awnings shelter the darkness wells. |
 | dev-standards · private | The shared hooks, checks, and contributor guides I use across my repositories. |
 | [My résumé](https://github.com/Cynfinitely/CYN_RESUME_WEBSITE) · [Site](https://cyn-resume-website.vercel.app) | A newspaper-style portfolio where each section opens like a story, from my work history to my latest videos. |
 
